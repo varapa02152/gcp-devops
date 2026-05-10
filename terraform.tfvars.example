@@ -1,0 +1,5 @@
+billing_project_id  = "your-admin-project"
+organization_id     = "123456789012"
+billing_account_id  = "000000-000000-000000"
+project_name        = "example-project"
+project_id_prefix   = "example"
